@@ -20,7 +20,7 @@ export default function ProgressTracking() {
   // Fetch progress from backend
   const loadProgress = async () => {
     try {
-      const res = await fetch(`http://192.168.1.8:3000/progress/${username}`);
+      const res = await fetch(`http://10.110.161.171:3000/progress/${username}`);
       if (!res.ok) {
         console.error("❌ Error fetching progress:", res.status);
         return;

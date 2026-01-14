@@ -524,7 +524,7 @@ export default function WorkoutPage() {
   // Retrieve profile
   const fetchProfile = async () => {
     try {
-      const res = await fetch(`http://192.168.1.8:3000/profile/${username}`);
+      const res = await fetch(`http://10.110.161.171:3000/profile/${username}`);
       if (!res.ok) {
         setProfile(null);
         setWorkouts([]);
@@ -564,7 +564,7 @@ export default function WorkoutPage() {
   // Save workouts
   const saveWorkoutsToDB = async (planNames: string[]) => {
     try {
-      await fetch(`http://192.168.1.8:3000/workouts/${username}`, {
+      await fetch(`http://10.110.161.171:3000/workouts/${username}`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ workouts: planNames }),
@@ -577,7 +577,7 @@ export default function WorkoutPage() {
   // Save progress
   const saveProgressToDB = async () => {
     try {
-      await fetch(`http://192.168.1.8:3000/progress/${username}`, {
+      await fetch(`http://10.110.161.171:3000/progress/${username}`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
