@@ -1,51 +1,24 @@
-# Welcome to your Expo app 👋
+# SilverLife
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Project Planning & Methodology
+<img width="1188" alt="image" src="https://github.com/user-attachments/assets/0f58e2da-7247-41eb-81f7-c6a6c68fa511" />
+<img width="1187" alt="image" src="https://github.com/user-attachments/assets/3ef07d98-06d8-4df3-838d-93cb06ff11a1" />
 
-## Get started
+## Requirement Gathering
+<img width="1187" alt="image" src="https://github.com/user-attachments/assets/3f31f71b-fc75-46ec-95a6-71c1a57a3777" />
 
-1. Install dependencies
+## Appilcation Screenshots
+<img width="1187" alt="image" src="https://github.com/user-attachments/assets/772266e7-3e6e-4dd6-a037-a9f17eec41c3" />
+<img width="1187" alt="image" src="https://github.com/user-attachments/assets/3242078e-d95f-4fe2-8cbc-88d85f330ecb" />
+<img width="1187" alt="image" src="https://github.com/user-attachments/assets/23e56e4a-e466-43a3-b08f-26226ec01bb4" />
+<img width="1188" alt="image" src="https://github.com/user-attachments/assets/b3ea6b70-e76f-4161-956b-e06e40667181" />
+<img width="1188" alt="image" src="https://github.com/user-attachments/assets/9f2cdac9-3968-4116-9fed-4f2f7d5dc524" />
 
-   ```bash
-   npm install
-   ```
+## Functional Testing
+<img width="1188" alt="image" src="https://github.com/user-attachments/assets/3b42c605-4b32-47ef-8036-2376c24a4cd4" />
 
-2. Start the app
+## User Experience
+<img width="1187" alt="image" src="https://github.com/user-attachments/assets/5240c47b-5aea-4444-bf4d-3670e48d2228" />
 
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
-"# SilverLife" 
+## Future Improvements
+<img width="1187" alt="image" src="https://github.com/user-attachments/assets/50741b00-c36e-4d41-a316-4c373ffe66c5" />
